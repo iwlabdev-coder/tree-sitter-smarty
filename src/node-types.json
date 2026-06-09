@@ -310,11 +310,6 @@
     }
   },
   {
-    "type": "php",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "string",
     "named": true,
     "fields": {},
@@ -377,11 +372,6 @@
     }
   },
   {
-    "type": "text",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "translate",
     "named": true,
     "fields": {},
@@ -429,7 +419,15 @@
     "named": true
   },
   {
+    "type": "php",
+    "named": true
+  },
+  {
     "type": "string_content",
+    "named": true
+  },
+  {
+    "type": "text",
     "named": true
   },
   {

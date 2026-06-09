@@ -37,13 +37,15 @@ module.exports = grammar({
 
     inline: $ => seq(
       '{',
-      alias($.text, $.php),
+      alias($._expr, $.php),
       repeat(seq(
         '|',
         $.modifier,
       )),
       '}'
     ),
+
+    _expr: $ => /[^|}]+/,
 
     include: $ => seq(
       '{include',
@@ -151,6 +153,6 @@ module.exports = grammar({
 
     _code: $ => token(/(\[[^\]]*\]|[A-Za-z_]\w*\([^)]*\)|\$[\w.\[\]]+|[^\s'"}|]+)/),
 
-    text: $ => prec(-1, /[^\s\|{*}-]([^\|{*}]*[^\|{*}-])?/),
+    text: $ => token(prec(-1, /([^{]|\{[ \t\r\n])+/)),
   },
 });
