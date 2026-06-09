@@ -33,7 +33,7 @@ module.exports = grammar({
       $.nocache,
     ),
 
-    comment: $ => seq('{*', /[^*]*/, '*}'),
+    comment: $ => token(seq('{*', /([^*]|\*+[^*}])*/, '*}')),
 
     inline: $ => seq(
       '{',

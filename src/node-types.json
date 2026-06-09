@@ -77,11 +77,6 @@
     }
   },
   {
-    "type": "comment",
-    "named": true,
-    "fields": {}
-  },
-  {
     "type": "else",
     "named": true,
     "fields": {
@@ -395,10 +390,6 @@
     "named": false
   },
   {
-    "type": "*}",
-    "named": false
-  },
-  {
     "type": ":",
     "named": false
   },
@@ -419,6 +410,10 @@
     "named": true
   },
   {
+    "type": "comment",
+    "named": true
+  },
+  {
     "type": "php",
     "named": true
   },
@@ -436,10 +431,6 @@
   },
   {
     "type": "{",
-    "named": false
-  },
-  {
-    "type": "{*",
     "named": false
   },
   {
